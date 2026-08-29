@@ -3,6 +3,7 @@
 We welcome any contributions. Here are a few guidelines to get started.
 
 - We strictly **do not accept AI generated code**. Any pull request containing AI generated code will be rejected.
+- **1 PR per feature**. Do not modify multiple features in 1 PR. Ensure that your PR has a meaningful single goal.
 - If your change involves a UI modification, please prioritize using the ```@material/web``` library.
 - Try not to edit the global stylesheets if possible.
 - Ensure that the code is **4 space indented using tabs**.
